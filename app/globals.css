@@ -75,3 +75,12 @@ body {
   background: rgba(6, 182, 212, 0.25);
   color: #ffffff;
 }
+
+/* Hide the placeholder once the actual Google Ads script successfully renders/fills the AdSense container */
+.adsbygoogle:not(:empty) + .google-ad-placeholder {
+  display: none !important;
+}
+
+.adsbygoogle[data-ad-status="filled"] + .google-ad-placeholder {
+  display: none !important;
+}
